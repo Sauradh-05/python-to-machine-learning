@@ -133,12 +133,12 @@ The notebook uses `ColumnTransformer` to apply different preprocessing steps to 
 
 ## Libraries used
 
-- **Python** — programming language.
-- **Pandas** — dataset creation and manipulation.
-- **NumPy** — numerical operations.
-- **Matplotlib** — visual inspection of feature distributions.
-- **Scikit-learn** — scaling, encoding, splitting, preprocessing pipelines, classification, and evaluation.
-- **Jupyter Notebook** — interactive environment for running code and documenting results.
+- **Python** - programming language.
+- **Pandas** - dataset creation and manipulation.
+- **NumPy** - numerical operations.
+- **Matplotlib** - visual inspection of feature distributions.
+- **Scikit-learn** - scaling, encoding, splitting, preprocessing pipelines, classification, and evaluation.
+- **Jupyter Notebook** - interactive environment for running code and documenting results.
 
 Install the dependencies if they are not already available:
 
